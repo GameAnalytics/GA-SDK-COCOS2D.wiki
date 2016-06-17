@@ -35,14 +35,36 @@ For certain types it is required to define a whitelist containing possible uniqu
 
 <br>
 ``` c++
-// Configure available virtual currencies and item types
-gameanalytics::GameAnalytics::configureAvailableResourceCurrencies("gems", "gold");
-gameanalytics::GameAnalytics::configureAvailableResourceItemTypes("boost", "lives");
-
-// Configure available custom dimensions
-gameanalytics::GameAnalytics::configureAvailableCustomDimensions01("ninja", "samurai");
-gameanalytics::GameAnalytics::configureAvailableCustomDimensions02("whale", "dolphin");
-gameanalytics::GameAnalytics::configureAvailableCustomDimensions03("horde", "alliance");
+{
+    std::vector<std::string> list;
+    list.push_back("gems");
+    list.push_back("gold");
+    gameanalytics::GameAnalytics::configureAvailableResourceCurrencies(list);
+}
+{
+    std::vector<std::string> list;
+    list.push_back("boost");
+    list.push_back("lives");
+    gameanalytics::GameAnalytics::configureAvailableResourceItemTypes(list);
+}
+{
+    std::vector<std::string> list;
+    list.push_back("ninja");
+    list.push_back("samurai");
+    gameanalytics::GameAnalytics::configureAvailableCustomDimensions01(list);
+}
+{
+    std::vector<std::string> list;
+    list.push_back("whale");
+    list.push_back("dolphin");
+    gameanalytics::GameAnalytics::configureAvailableCustomDimensions02(list);
+}
+{
+    std::vector<std::string> list;
+    list.push_back("horde");
+    list.push_back("alliance");
+    gameanalytics::GameAnalytics::configureAvailableCustomDimensions03(list);
+}
 ```
 <br>
 >:information_source:  
