@@ -24,6 +24,7 @@ Copy all the files inside the **proj.ios_mac/ios** folder and paste them here:
 
 - **[PROJECT_ROOT_FOLDER]/proj.ios_mac/ios**
 
+<br>
 ###Android
 Modify the following files:
 
@@ -52,3 +53,10 @@ and the following to LOCAL_C_INCLUDES:
 ``` mk
 $(LOCAL_PATH)/gameanalytics
 ```
+
+<br>
+###iOS
+Open and modify the .xcodeproj file inside **[PROJECT_ROOT_FOLDER]/proj.ios_mac/** with the following:
+
+- Add **libGameAnalytics.a** and **libsqlite3.tbd** to **Link Binary with Libraries**
+- Add all *.cpp**, **.mm** and **.h** files from **Classes** and **proj.ios_mac/ios** to the project
