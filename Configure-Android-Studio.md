@@ -24,7 +24,9 @@ Add the following to the dependencies:
 compile 'com.gameanalytics.sdk:gameanalytics-android:3.2.4'
 ```
 
-Add the following to LOCAL_SRC_FILES inside **[PROJECT_ROOT_FOLDER]/proj.android-studio/app/jni/Android.mk**:<br>
+<br>
+**[PROJECT_ROOT_FOLDER]/proj.android-studio/app/jni/Android.mk**:<br>
+Add the following to LOCAL_SRC_FILES:
 
 ``` mk
 gameanalytics/GameAnalyticsJNI.cpp \
