@@ -1,5 +1,6 @@
 Modify the following files:
 
+<br>
 **[PROJECT_ROOT_FOLDER]/proj.android-studio/build.gradle**:<br>
 Add the following to the repositories: 
 
@@ -14,6 +15,7 @@ buildToolsVersion "23.0.1"
 targetSdkVersion 23
 ```
 
+<br>
 **[PROJECT_ROOT_FOLDER]/proj.android-studio/app/build.gradle**:<br>
 Add the following to the dependencies: 
 
