@@ -1,12 +1,21 @@
 Modify the following files:
 
-Add the following to the repositories inside **[PROJECT_ROOT_FOLDER]/proj.android-studio/build.gradle**:<br>
+**[PROJECT_ROOT_FOLDER]/proj.android-studio/build.gradle**:<br>
+Add the following to the repositories: 
 
 ``` gradle
 maven { url 'http://maven.gameanalytics.com/release' }
 ```
 
-Add the following to the dependencies inside **[PROJECT_ROOT_FOLDER]/proj.android-studio/app/build.gradle**:<br>
+Set:
+``` gradle
+compileSdkVersion 23
+buildToolsVersion "23.0.1"
+targetSdkVersion 23
+```
+
+**[PROJECT_ROOT_FOLDER]/proj.android-studio/app/build.gradle**:<br>
+Add the following to the dependencies: 
 
 ``` gradle
 // use latest version instead version number in this example
