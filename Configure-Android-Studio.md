@@ -25,3 +25,6 @@ and the following to LOCAL_C_INCLUDES:
 ``` mk
 $(LOCAL_PATH)/gameanalytics
 ```
+
+<br><br>
+[**NEXT &nbsp;→**](Configure XCode)
