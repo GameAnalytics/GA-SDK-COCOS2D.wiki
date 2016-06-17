@@ -23,3 +23,19 @@ Copy **libGameAnalytics.a** found inside the **proj.ios_mac** and paste it here:
 Copy all the files inside the **proj.ios_mac/ios** folder and paste them here:
 
 - **[PROJECT_ROOT_FOLDER]/proj.ios_mac/ios**
+
+###Android
+Modify the following files:
+
+Add the following to the repositories inside **[PROJECT_ROOT_FOLDER]/proj.android-studio/build.gradle**:<br>
+
+``` gradle
+maven { url 'http://maven.gameanalytics.com/release' }
+```
+
+Add the following to the dependencies inside the **[PROJECT_ROOT_FOLDER]/proj.android-studio/app/build.gradle**:<br>
+
+``` gradle
+// use latest version instead version number in this example
+compile 'com.gameanalytics.sdk:gameanalytics-android:3.2.4'
+```
