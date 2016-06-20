@@ -54,7 +54,7 @@ bool AppDelegate::applicationDidFinishLaunching() {
         gameanalytics::GameAnalytics::configureAvailableCustomDimensions03(list);
     }
     
-    gameanalytics::GameAnalytics::initialize("c6cfc80ff69d1e7316bf1e0c8194eda6", "e0ae4809f70e2fa96916c7060f417ae53895f18d");
+    gameanalytics::GameAnalytics::initialize("[game key]", "[secret key]");
 
     return true;
 }
