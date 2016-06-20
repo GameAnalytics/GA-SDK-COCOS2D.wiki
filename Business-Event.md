@@ -22,7 +22,24 @@ When submitting a Business Event supply the following from the IAP procedure.
 Read more about retrieving these needed fields at the Google documentation [here](http://developer.android.com/google/play/billing/billing_reference.html).
 
 <br>
-Add a business event when an in-app purchase is completed.
+Add a business event when an in-app purchase is completed (Google Play Store only supported at the moment).
 ``` c++
-gameanalytics::GameAnalytics::addBusinessEventWithCurrency("USD", 1000, "item", "id", "cart", "[receipt]", "google_play", "[signature]");
+gameanalytics::GameAnalytics::addBusinessEvent("USD", 1000, "item", "id", "cart", "[receipt]", "[signature]");
 ```
+
+<br>
+
+Field            | Type    | Description | Example
+:--------------- | :------ | :------------- | :----------
+currency         | string  | Currency code in ISO 4217 format. | USD
+amount           | integer | Amount in **cents**. | 99 is 0.99$
+itemType         | string  | The type / category of the item. | GoldPacks
+itemId           | string  | Specific item bought. | 1000GoldPack
+cartType         | string  | The game location of the purchase. <br>Max 10 unique values. | EndOfLevel
+receipt          | base64 string  | The transaction receipt. Null allowed. | null
+store            | string  | App store used. Can only be google_play at the moment. | google_play
+signature        | base64 string  | The transaction receipt signature. Null allowed. | null
+
+
+<br>
+If the receipt/signature is **null** (or is an invalid receipt) then it will be submitted to the GA server but will register as **not validated**. 
