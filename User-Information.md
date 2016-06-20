@@ -20,7 +20,7 @@ gameanalytics::GameAnalytics::setBirthYear(1980);
 ```
 
 Set Facebook ID.
-``` java
+``` c++
 gameanalytics::GameAnalytics::setFacebookId("123456789012345");
 ```
 
