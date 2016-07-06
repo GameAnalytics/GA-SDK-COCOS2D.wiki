@@ -14,11 +14,6 @@ Copy the **gameanalytics** folder found inside the **proj.android-studio/app/jni
 
 - **[PROJECT_ROOT_FOLDER]/proj.android-studio/app/jni** 
 
-**proj.ios_mac**
-Copy **libGameAnalytics.a** found inside the **proj.ios_mac** and paste it here:
-
-- **[PROJECT_ROOT_FOLDER]/proj.ios_mac** 
-
 **proj.ios_mac/ios**
 Copy all the files inside the **proj.ios_mac/ios** folder and paste them here:
 
