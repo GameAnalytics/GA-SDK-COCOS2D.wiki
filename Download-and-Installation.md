@@ -19,6 +19,10 @@ Copy all the files inside the **proj.ios_mac/ios** folder and paste them here:
 
 - **[PROJECT_ROOT_FOLDER]/proj.ios_mac/ios**
 
+**proj.ios_mac/mac**
+Copy all the files inside the **proj.ios_mac/mac** folder and paste them here:
+
+- **[PROJECT_ROOT_FOLDER]/proj.ios_mac/mac**
 
 <br><br>
 [**NEXT &nbsp;→**](Configure Android Studio)
