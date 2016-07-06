@@ -77,7 +77,7 @@ and add **gameanalytics::GameAnalytics::onStop()** to **applicationDidEnterBackg
 
 ```c++
 void AppDelegate::applicationDidEnterBackground() {
-    Director::getInstance()->stopAnimation();
+    // ...other code
 
 #if (CC_TARGET_PLATFORM == CC_PLATFORM_MAC) || (CC_TARGET_PLATFORM == CC_PLATFORM_WIN32)
     gameanalytics::GameAnalytics::onStop();
