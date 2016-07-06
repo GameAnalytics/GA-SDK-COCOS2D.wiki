@@ -76,6 +76,13 @@ int main(int argc, char *argv[])
 and add **gameanalytics::GameAnalytics::onStop()** to **applicationDidEnterBackground()** in **AppDelegate.cpp** like this:
 
 ```c++
+// ...other headers
+#if (CC_TARGET_PLATFORM == CC_PLATFORM_MAC) || (CC_TARGET_PLATFORM == CC_PLATFORM_WIN32)
+#include "cpp/GameAnalytics.h"
+#endif
+
+// ...other code
+
 void AppDelegate::applicationDidEnterBackground() {
     // ...other code
 
