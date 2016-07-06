@@ -60,5 +60,30 @@ bool AppDelegate::applicationDidFinishLaunching() {
 }
 ```
 
+###Specific for Windows and Mac builds
+When running on Windows and Mac platforms Cocos2D has no way to catch when the application exits, so to trigger the end session event add the **AppDelegate.applicationDidEnterBackground()** to **main.cpp** like this:
+
+```c++
+int main(int argc, char *argv[])
+{
+    AppDelegate app;
+    int i = Application::getInstance()->run();
+    app.applicationDidEnterBackground();
+    return i;
+}
+```
+
+and add **gameanalytics::GameAnalytics::onStop()** to **applicationDidEnterBackground()** in **AppDelegate.cpp** like this:
+
+```c++
+void AppDelegate::applicationDidEnterBackground() {
+    Director::getInstance()->stopAnimation();
+
+#if (CC_TARGET_PLATFORM == CC_PLATFORM_MAC) || (CC_TARGET_PLATFORM == CC_PLATFORM_WIN32)
+    gameanalytics::GameAnalytics::onStop();
+#endif
+}
+```
+
 <br><br>
 [**NEXT &nbsp;→**](About Events)
