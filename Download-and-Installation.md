@@ -24,5 +24,10 @@ Copy all the files inside the **proj.ios_mac/mac** folder and paste them here:
 
 - **[PROJECT_ROOT_FOLDER]/proj.ios_mac/mac**
 
+**proj.win32**
+Copy all the files inside the **proj.win32** folder and paste them here:
+
+- **[PROJECT_ROOT_FOLDER]/proj.win32**
+
 <br><br>
 [**NEXT &nbsp;→**](Configure Android Studio)
