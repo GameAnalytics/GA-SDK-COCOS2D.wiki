@@ -12,4 +12,4 @@ Open and modify the .xcodeproj file inside **[PROJECT_ROOT_FOLDER]/proj.ios_mac/
 Now you are ready to write some code!
 
 <br><br>
-[**NEXT &nbsp;→**](Using the SDK)
+[**NEXT &nbsp;→**](Configure Visual Studio)
