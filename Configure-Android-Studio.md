@@ -64,8 +64,6 @@ Here is an example of an activity entry inside the **AndroidManifest.xml**.
 </activity>
 ```
 
-<br>
-Now you are ready to write some code!
 
 <br><br>
 [**NEXT &nbsp;→**](Configure XCode)
