@@ -10,7 +10,7 @@ gameanalytics::GameAnalytics::initialize("[game key]", "[secret key]");
 > Head over [here](http://go.gameanalytics.com/signup) and register your game at the GameAnalytics website!
 
 <br>
-Below is common example of the code placed in the **AppDelegate** class.
+Below is a common example of the code placed in the **AppDelegate** class.
 
 ``` c++  
 #include "GameAnalytics.h"
