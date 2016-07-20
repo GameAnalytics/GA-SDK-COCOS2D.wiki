@@ -44,7 +44,7 @@ itemId        | string  | For **sink** events it can describe the specific item 
 
 <br>
 > :information_source:  
-> For more information on the resource event go [here](http://www.gameanalytics.com/docs/ga-data/) .
+> For more information on the resource event go [here](http://www.gameanalytics.com/docs/ga-data/).
 
 <br><br>
 [**NEXT &nbsp;→**](Progression Event)
