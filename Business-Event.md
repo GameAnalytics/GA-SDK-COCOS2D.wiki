@@ -11,6 +11,9 @@ Business events are used to track (and validate) real-money transactions.
 > Some configuration is needed before receipt validation will be active.  
 > Read information about validation and requirements for different platforms [here](http://www.gameanalytics.com/docs/purchase-validation). 
 
+##Getting receipts in Cocos2D
+To get receipts from In-App purchases in Android and iOS please look this integration (http://docs.sdkbox.com/en/plugins/iap/v3-cpp/)[guide] and especially look (http://docs.sdkbox.com/en/plugins/iap/v3-cpp/#implement-your-own-verification)[here] as you need the IAP receipts to send with your business events.
+
 ##Android
 ####Business event with receipt
 When submitting a Business Event supply the following from the IAP procedure.
