@@ -1,5 +1,6 @@
 The **configuration phase** happens **before initialization** is called. The available configuration options are listed here.
 - build
+- custom userId
 - available (allowed) custom dimensions
 - available (allowed) resource currencies
 - available (allowed) resource item types
@@ -14,12 +15,13 @@ Build is used to specify the current version of your game. Specify it using a st
 ```
 
 <br>
-**User id**
+**Custom userId**
 
-The SDK will automatically generate a user id and this is perfectly fine for almost all cases. Sometimes it is useful to supply this user_id manually - for example if you download raw data for processing and need to match your internal user id (could be a database index on your user table) to the data collected through GameAnalytics. 
+The SDK will **automatically generate a user id** and this is perfectly fine for almost all cases.  
+Sometimes it is useful to supply this user_id manually - for example if you download raw data for processing and need to match your internal user id (could be a database index on your user table) to the data collected through GameAnalytics. **Do not use a custom userId** unless you **have a specific need** for using it.
 
-
-Note that if you introduce this into a game that is already deployed (using the automatic id) it will start counting existing users as **new users** and your metrics will be affected. Use this from the start of the app lifetime. 
+<br>
+Note that if you introduce this into a game that is already deployed (using the automatic id) it will start counting existing users as **new users** and your metrics will be affected. Use this from the start of the app lifetime when you need. 
 
 ``` c++
  gameanalytics::GameAnalytics::configureUserId("user1234567879");
