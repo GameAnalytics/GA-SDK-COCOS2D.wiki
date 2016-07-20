@@ -22,31 +22,35 @@ bool AppDelegate::applicationDidFinishLaunching() {
     gameanalytics::GameAnalytics::setEnabledVerboseLog(true);
     
     gameanalytics::GameAnalytics::configureBuild("0.10");
-    
+
     {
         std::vector<std::string> list;
         list.push_back("gems");
         list.push_back("gold");
         gameanalytics::GameAnalytics::configureAvailableResourceCurrencies(list);
     }
+
     {
         std::vector<std::string> list;
         list.push_back("boost");
         list.push_back("lives");
         gameanalytics::GameAnalytics::configureAvailableResourceItemTypes(list);
     }
+
     {
         std::vector<std::string> list;
         list.push_back("ninja");
         list.push_back("samurai");
         gameanalytics::GameAnalytics::configureAvailableCustomDimensions01(list);
     }
+
     {
         std::vector<std::string> list;
         list.push_back("whale");
         list.push_back("dolphin");
         gameanalytics::GameAnalytics::configureAvailableCustomDimensions02(list);
     }
+
     {
         std::vector<std::string> list;
         list.push_back("horde");
