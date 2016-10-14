@@ -26,6 +26,8 @@ In the **[PROJECT_ROOT_FOLDER]/proj.android-studio/app/build.gradle** file add t
 compile 'com.gameanalytics.sdk:gameanalytics-android:3.2.4'
 ```
 
+You can find the latest version of the Android library [here](https://github.com/GameAnalytics/GA-SDK-ANDROID).
+
 <br>
 <br>
 ### proj.android-studio/app/jni/Android.mk
