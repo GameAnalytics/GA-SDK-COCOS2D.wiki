@@ -12,9 +12,9 @@ maven { url 'http://maven.gameanalytics.com/release' }
 In the same file you should make sure the following settings are at least supporting **version 23** for your app.  
 
 ``` gradle
-compileSdkVersion 23
-buildToolsVersion "23.0.1"
-targetSdkVersion 23
+compileSdkVersion 24
+buildToolsVersion "24.0.2"
+targetSdkVersion 24
 ```
 
 <br>
