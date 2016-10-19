@@ -9,7 +9,7 @@ In the **[PROJECT_ROOT_FOLDER]/proj.android-studio/build.gradle** file add the f
 maven { url 'http://maven.gameanalytics.com/release' }
 ```
 
-In the same file you should make sure the following settings are at least supporting **version 23** for your app.  
+In the same file you should make sure the following settings are at least supporting **version 24** for your app.  
 
 ``` gradle
 compileSdkVersion 24
