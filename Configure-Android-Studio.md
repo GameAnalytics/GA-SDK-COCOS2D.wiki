@@ -3,7 +3,7 @@
 <br>
 ### proj.android-studio/build.gradle
 
-In the **[PROJECT_ROOT_FOLDER]/proj.android-studio/build.gradle** file add the following to the repository section. 
+In the **[PROJECT_ROOT_FOLDER]/proj.android-studio/build.gradle** file add the following to the repository section (under allprojects). 
 
 ``` gradle
 maven { url 'http://maven.gameanalytics.com/release' }
