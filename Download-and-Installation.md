@@ -29,5 +29,10 @@ Copy all the files inside the **proj.win32** folder and paste them here:
 
 - **[PROJECT_ROOT_FOLDER]/proj.win32**
 
+<br>
+Copy all the files inside the **proj.win10** folder and paste them here:
+
+- **[PROJECT_ROOT_FOLDER]/proj.win10**
+
 <br><br>
 [**NEXT &nbsp;→**](Configure Android Studio)
