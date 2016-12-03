@@ -11,7 +11,7 @@ The **configuration phase** happens **before initialization** is called. The ava
 Build is used to specify the current version of your game. Specify it using a string. Recommended to use a 3 digit version like [major].[minor].[patch] 
 ``` c++
  // Set build version
- gameanalytics::GameAnalytics::configureBuild("android 1.0.0");
+ gameanalytics::cocos2d::GameAnalytics::configureBuild("android 1.0.0");
 ```
 
 <br>
