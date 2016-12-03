@@ -6,24 +6,24 @@ Resource events are used to register the flow of your in-game economy (virtual c
 
 **source** (add) Gem currency from an in-app purchase.
 ``` c++
-gameanalytics::GameAnalytics::addResourceEvent(gameanalytics::EGAResourceFlowType::Source, "Gems", 400, "IAP", "Coins400");
+gameanalytics::cocos2d::GameAnalytics::addResourceEvent(gameanalytics::cocos2d::EGAResourceFlowType::Source, "Gems", 400, "IAP", "Coins400");
 ````
 
 **sink** (subtract) Gem currency to buy an item.
 ``` c++
-gameanalytics::GameAnalytics::addResourceEvent(gameanalytics::EGAResourceFlowType::Sink, "Gems", 400, "Weapons", "SwordOfFire");
+gameanalytics::cocos2d::GameAnalytics::addResourceEvent(gameanalytics::cocos2d::EGAResourceFlowType::Sink, "Gems", 400, "Weapons", "SwordOfFire");
 ````
 
 **sink** (subtract) Gem currency to **source** (buy) some amount of another virtual currency (BeamBooster).
 ``` c++
-gameanalytics::GameAnalytics::addResourceEvent(gameanalytics::EGAResourceFlowType::Sink, "Gems", 100, "Boosters", "BeamBooster5Pack");
+gameanalytics::cocos2d::GameAnalytics::addResourceEvent(gameanalytics::cocos2d::EGAResourceFlowType::Sink, "Gems", 100, "Boosters", "BeamBooster5Pack");
 
-gameanalytics::GameAnalytics::addResourceEvent(gameanalytics::EGAResourceFlowType::Source, "BeamBooster", 5, "Gems", "BeamBooster5Pack");
+gameanalytics::cocos2d::GameAnalytics::addResourceEvent(gameanalytics::cocos2d::EGAResourceFlowType::Source, "BeamBooster", 5, "Gems", "BeamBooster5Pack");
 ````
 
 **sink** (subtract) 3 BeamBooster currency that were used during a level.
 ``` c++
-gameanalytics::GameAnalytics::addResourceEvent(gameanalytics::EGAResourceFlowType::Sink, "BeamBooster", 3, "Gameplay", "BeamBooster5Pack");
+gameanalytics::cocos2d::GameAnalytics::addResourceEvent(gameanalytics::cocos2d::EGAResourceFlowType::Sink, "BeamBooster", 3, "Gameplay", "BeamBooster5Pack");
 ```
 
 <br>
