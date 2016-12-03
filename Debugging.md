@@ -10,7 +10,7 @@ Short messages will be output when enabled explaining when some action is being 
 
 Enable info log when implementing the SDK - remember to **turn it off** in production!
 ``` c++
-gameanalytics::GameAnalytics::setEnabledInfoLog(true);
+gameanalytics::cocos2d::GameAnalytics::setEnabledInfoLog(true);
 ```
 
 ``` ShellSession
@@ -25,7 +25,7 @@ Console output when each event is added (all fields) in JSON string format. This
 
 Enable verbose log when troubleshooting events.
 ``` c++
-gameanalytics::GameAnalytics::setEnabledVerboseLog(true);
+gameanalytics::cocos2d::GameAnalytics::setEnabledVerboseLog(true);
 ```
 
 This can result in a lot of text. When troubleshooting/debugging events it is therefore recommended to enable/disable when performing the action that need inspection.
@@ -33,11 +33,11 @@ This can result in a lot of text. When troubleshooting/debugging events it is th
 Troubleshooting example.
 ``` c++
  // enable verbose log
- gameanalytics::GameAnalytics::setEnabledVerboseLog(true);
+ gameanalytics::cocos2d::GameAnalytics::setEnabledVerboseLog(true);
  // add event you need to troubleshoot / inspect
- gameanalytics::GameAnalytics::addDesignEvent("Some:Event", 100);
+ gameanalytics::cocos2d::GameAnalytics::addDesignEvent("Some:Event", 100);
  // disable verbose log 
- gameanalytics::GameAnalytics::setEnabledVerboseLog(false);
+ gameanalytics::cocos2d::GameAnalytics::setEnabledVerboseLog(false);
 
 ```
 
