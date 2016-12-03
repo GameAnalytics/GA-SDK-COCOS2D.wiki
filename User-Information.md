@@ -11,24 +11,24 @@ During the game it is possible to set information about your users that will the
 <br>
 Set gender.
 ``` c++
-gameanalytics::GameAnalytics::setGender(gameanalytics::EGAGender::Female);
+gameanalytics::cocos2d::GameAnalytics::setGender(gameanalytics::cocos2d::EGAGender::Female);
 ```
 
 Set birthyear.
 ``` c++
-gameanalytics::GameAnalytics::setBirthYear(1980);
+gameanalytics::cocos2d::GameAnalytics::setBirthYear(1980);
 ```
 
 Set Facebook ID.
 ``` c++
-gameanalytics::GameAnalytics::setFacebookId("123456789012345");
+gameanalytics::cocos2d::GameAnalytics::setFacebookId("123456789012345");
 ```
 
 <br>
 
 Field        | Type     | Description | Example 
 :------------| :------- | :------------- | :---------
-gender       | string   | Gender of player. | gameanalytics::EGAGender::Female,  gameanalytics::EGAGender::Male
+gender       | string   | Gender of player. | gameanalytics::cocos2d::EGAGender::Female,  gameanalytics::cocos2d::EGAGender::Male
 birthYear    | integer   | The year the player was born. | 1980
 facebookId   | string   | Facebook Id of the player. | 123456789012345
 
