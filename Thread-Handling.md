@@ -6,11 +6,11 @@ Consider this example with 3 calls.
 
 ``` c++
 // Configure build version
-gameanalytics::GameAnalytics::configureBuild("alpha 0.1.0");
+gameanalytics::cocos2d::GameAnalytics::configureBuild("alpha 0.1.0");
 // Initialize
-gameanalytics::GameAnalytics::initialize("12341234123412341234123412341234", "1234123412341234123412341234123412341234");
+gameanalytics::cocos2d::GameAnalytics::initialize("12341234123412341234123412341234", "1234123412341234123412341234123412341234");
 // Add Design event
-gameanalytics::GameAnalytics::addDesignEvent("Some:Event");
+gameanalytics::cocos2d::GameAnalytics::addDesignEvent("Some:Event");
 ``` 
 
 The configureBuild is required to be called **before initialize** is completely finished. The design event call is required **after initialize** is finished. The queuing will make sure that each task is completely finished before proceeding to the next one.
