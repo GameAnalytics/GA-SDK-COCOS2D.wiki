@@ -11,9 +11,9 @@ During the game it is possible to set the **active** value for each custom dimen
 
 Setting each custom dimension.
 ``` c++
-gameanalytics::GameAnalytics::setCustomDimension01("ninja");
-gameanalytics::GameAnalytics::setCustomDimension02("dolphin");
-gameanalytics::GameAnalytics::setCustomDimension03("horde");
+gameanalytics::cocos2d::GameAnalytics::setCustomDimension01("ninja");
+gameanalytics::cocos2d::GameAnalytics::setCustomDimension02("dolphin");
+gameanalytics::cocos2d::GameAnalytics::setCustomDimension03("horde");
 ```
 
 Field            | Type    | Description | Example
