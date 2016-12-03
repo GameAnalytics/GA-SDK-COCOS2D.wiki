@@ -2,7 +2,7 @@ Call this method to initialize using the **game key** and **secret key** for you
 
 ``` c++
 // Initialize
-gameanalytics::GameAnalytics::initialize("[game key]", "[secret key]");
+gameanalytics::cocos2d::GameAnalytics::initialize("[game key]", "[secret key]");
 ``` 
 
 >:bulb:  
@@ -18,47 +18,47 @@ Below is a common example of the code placed in the **AppDelegate** class.
 bool AppDelegate::applicationDidFinishLaunching() {
     // ... other code from your project ...
 
-    gameanalytics::GameAnalytics::setEnabledInfoLog(true);
-    gameanalytics::GameAnalytics::setEnabledVerboseLog(true);
+    gameanalytics::cocos2d::GameAnalytics::setEnabledInfoLog(true);
+    gameanalytics::cocos2d::GameAnalytics::setEnabledVerboseLog(true);
     
-    gameanalytics::GameAnalytics::configureBuild("0.10");
+    gameanalytics::cocos2d::GameAnalytics::configureBuild("0.10");
 
     {
         std::vector<std::string> list;
         list.push_back("gems");
         list.push_back("gold");
-        gameanalytics::GameAnalytics::configureAvailableResourceCurrencies(list);
+        gameanalytics::cocos2d::GameAnalytics::configureAvailableResourceCurrencies(list);
     }
 
     {
         std::vector<std::string> list;
         list.push_back("boost");
         list.push_back("lives");
-        gameanalytics::GameAnalytics::configureAvailableResourceItemTypes(list);
+        gameanalytics::cocos2d::GameAnalytics::configureAvailableResourceItemTypes(list);
     }
 
     {
         std::vector<std::string> list;
         list.push_back("ninja");
         list.push_back("samurai");
-        gameanalytics::GameAnalytics::configureAvailableCustomDimensions01(list);
+        gameanalytics::cocos2d::GameAnalytics::configureAvailableCustomDimensions01(list);
     }
 
     {
         std::vector<std::string> list;
         list.push_back("whale");
         list.push_back("dolphin");
-        gameanalytics::GameAnalytics::configureAvailableCustomDimensions02(list);
+        gameanalytics::cocos2d::GameAnalytics::configureAvailableCustomDimensions02(list);
     }
 
     {
         std::vector<std::string> list;
         list.push_back("horde");
         list.push_back("alliance");
-        gameanalytics::GameAnalytics::configureAvailableCustomDimensions03(list);
+        gameanalytics::cocos2d::GameAnalytics::configureAvailableCustomDimensions03(list);
     }
     
-    gameanalytics::GameAnalytics::initialize("[game key]", "[secret key]");
+    gameanalytics::cocos2d::GameAnalytics::initialize("[game key]", "[secret key]");
 
     return true;
 }
