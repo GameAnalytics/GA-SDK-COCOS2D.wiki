@@ -24,7 +24,7 @@ Sometimes it is useful to supply this user_id manually - for example if you down
 Note that if you introduce this into a game that is already deployed (using the automatic id) it will start counting existing users as **new users** and your metrics will be affected. Use this from the start of the app lifetime when you need. 
 
 ``` c++
- gameanalytics::GameAnalytics::configureUserId("user1234567879");
+ gameanalytics::cocos2d::GameAnalytics::configureUserId("user1234567879");
 ```
 <br>
 **Specifying allowed values**
@@ -41,31 +41,31 @@ For certain types it is required to define a whitelist containing possible uniqu
     std::vector<std::string> list;
     list.push_back("gems");
     list.push_back("gold");
-    gameanalytics::GameAnalytics::configureAvailableResourceCurrencies(list);
+    gameanalytics::cocos2d::GameAnalytics::configureAvailableResourceCurrencies(list);
 }
 {
     std::vector<std::string> list;
     list.push_back("boost");
     list.push_back("lives");
-    gameanalytics::GameAnalytics::configureAvailableResourceItemTypes(list);
+    gameanalytics::cocos2d::GameAnalytics::configureAvailableResourceItemTypes(list);
 }
 {
     std::vector<std::string> list;
     list.push_back("ninja");
     list.push_back("samurai");
-    gameanalytics::GameAnalytics::configureAvailableCustomDimensions01(list);
+    gameanalytics::cocos2d::GameAnalytics::configureAvailableCustomDimensions01(list);
 }
 {
     std::vector<std::string> list;
     list.push_back("whale");
     list.push_back("dolphin");
-    gameanalytics::GameAnalytics::configureAvailableCustomDimensions02(list);
+    gameanalytics::cocos2d::GameAnalytics::configureAvailableCustomDimensions02(list);
 }
 {
     std::vector<std::string> list;
     list.push_back("horde");
     list.push_back("alliance");
-    gameanalytics::GameAnalytics::configureAvailableCustomDimensions03(list);
+    gameanalytics::cocos2d::GameAnalytics::configureAvailableCustomDimensions03(list);
 }
 ```
 <br>
