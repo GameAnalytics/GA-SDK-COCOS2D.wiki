@@ -70,6 +70,13 @@ Copy the **libs** folder inside the **js/frameworks/runtime-src/proj.win32** fol
 - **[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/proj.win32**
 
 ###Modifying files
+[JS_PROJECT_ROOT_FOLDER]/project.json
+
+Add the following line in the **jsList** section:
+
+- "src/ga_enums.js"
+
+<br>
 ####[JS_PROJECT_ROOT_FOLDER]frameworks/runtime-src/Classes
 Include the following header:
 
