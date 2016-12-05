@@ -90,5 +90,9 @@ Add the following line in the **applicationDidFinishLaunching()** method:
 sc->addRegisterCallback(register_all_GameAnalyticsJS);
 ```
 
+Lua
+---
+###Copying files
+
 <br><br>
 [**NEXT &nbsp;→**](Configure Android Studio)
