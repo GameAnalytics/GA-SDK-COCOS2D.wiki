@@ -39,14 +39,10 @@ Copy the **libs** folder inside the **cpp/proj.win10** folder and paste it here:
 JS
 --- 
 
+###Copying files
 Copy all the files inside the **js/src** folder and paste it here:
 
 - **[JS_PROJECT_ROOT_FOLDER]/src**
-
-<br>
-Edit **[JS_PROJECT_ROOT_FOLDER]/project.json** and add the following line in the **jsList** section:
-
-- **"src/GameAnalyticsJS_api.js"**
 
 <br>
 Copy all the files/folders inside the **js/frameworks/runtime-src/Classes** folder and paste them here:
@@ -72,6 +68,11 @@ Copy all the files inside the **js/frameworks/runtime-src/proj.ios_mac/mac** fol
 Copy the **libs** folder inside the **js/frameworks/runtime-src/proj.win32** folder and paste it here:
 
 - **[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/proj.win32**
+
+###Modifying files
+Edit **[JS_PROJECT_ROOT_FOLDER]/project.json** and add the following line in the **jsList** section:
+
+- **"src/GameAnalyticsJS_api.js"**
 
 <br><br>
 [**NEXT &nbsp;→**](Configure Android Studio)
