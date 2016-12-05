@@ -74,5 +74,12 @@ Edit **[JS_PROJECT_ROOT_FOLDER]/project.json** and add the following line in the
 
 - **"src/GameAnalyticsJS_api.js"**
 
+<br>
+Edit **[JS_PROJECT_ROOT_FOLDER]frameworks/runtime-src/Classes** and add the following line in the **applicationDidFinishLaunching()** method:
+
+``` c++
+sc->addRegisterCallback(register_all_GameAnalyticsJS);
+```
+
 <br><br>
 [**NEXT &nbsp;→**](Configure Android Studio)
