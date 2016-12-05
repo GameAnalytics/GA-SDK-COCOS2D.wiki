@@ -7,34 +7,34 @@ Unzip the downloaded .zip and place folders in your Cocos2D project as described
 C++
 ---
 
-Copy all the files inside the **Classes** folder and paste them here:
+Copy all the files inside the **cpp/Classes** folder and paste them here:
 
-- **[PROJECT_ROOT_FOLDER]/Classes**
-
-<br>
-Copy the **gameanalytics** folder found inside the **proj.android-studio/app/jni** and paste it here:
-
-- **[PROJECT_ROOT_FOLDER]/proj.android-studio/app/jni** 
+- **[CPP_PROJECT_ROOT_FOLDER]/Classes**
 
 <br>
-Copy all the files inside the **proj.ios_mac/ios** folder and paste them here:
+Copy the **gameanalytics** folder found inside the **cpp/proj.android-studio/app/jni** and paste it here:
 
-- **[PROJECT_ROOT_FOLDER]/proj.ios_mac/ios**
-
-<br>
-Copy all the files inside the **proj.ios_mac/mac** folder and paste them here:
-
-- **[PROJECT_ROOT_FOLDER]/proj.ios_mac/mac**
+- **[CPP_PROJECT_ROOT_FOLDER]/proj.android-studio/app/jni** 
 
 <br>
-Copy all the files inside the **proj.win32** folder and paste them here:
+Copy all the files inside the **cpp/proj.ios_mac/ios** folder and paste them here:
 
-- **[PROJECT_ROOT_FOLDER]/proj.win32**
+- **[CPP_PROJECT_ROOT_FOLDER]/proj.ios_mac/ios**
 
 <br>
-Copy all the files inside the **proj.win10** folder and paste them here:
+Copy all the files inside the **cpp/proj.ios_mac/mac** folder and paste them here:
 
-- **[PROJECT_ROOT_FOLDER]/proj.win10**
+- **[CPP_PROJECT_ROOT_FOLDER]/proj.ios_mac/mac**
+
+<br>
+Copy all the files inside the **cpp/proj.win32** folder and paste them here:
+
+- **[CPP_PROJECT_ROOT_FOLDER]/proj.win32**
+
+<br>
+Copy all the files inside the **cpp/proj.win10** folder and paste them here:
+
+- **[CPP_PROJECT_ROOT_FOLDER]/proj.win10**
 
 <br><br>
 [**NEXT &nbsp;→**](Configure Android Studio)
