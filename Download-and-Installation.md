@@ -6,7 +6,7 @@ Unzip the downloaded .zip and place folders in your Cocos2D project as described
 
 C++
 ---
-
+###Copying files
 Copy all the files/folders inside the **cpp/Classes** folder and paste them here:
 
 - **[CPP_PROJECT_ROOT_FOLDER]/Classes**
