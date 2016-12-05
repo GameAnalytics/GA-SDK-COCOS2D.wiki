@@ -70,12 +70,20 @@ Copy the **libs** folder inside the **js/frameworks/runtime-src/proj.win32** fol
 - **[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/proj.win32**
 
 ###Modifying files
-Edit **[JS_PROJECT_ROOT_FOLDER]/project.json** and add the following line in the **jsList** section:
+
+####[JS_PROJECT_ROOT_FOLDER]/project.json
+Add the following line in the **jsList** section:
 
 - **"src/GameAnalyticsJS_api.js"**
 
-<br>
-Edit **[JS_PROJECT_ROOT_FOLDER]frameworks/runtime-src/Classes** and add the following line in the **applicationDidFinishLaunching()** method:
+####[JS_PROJECT_ROOT_FOLDER]frameworks/runtime-src/Classes
+Include the following header:
+
+``` c++
+#include "jsbindings/GameAnalyticsJS.hpp"
+```
+
+Add the following line in the **applicationDidFinishLaunching()** method:
 
 ``` c++
 sc->addRegisterCallback(register_all_GameAnalyticsJS);
