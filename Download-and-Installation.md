@@ -76,6 +76,7 @@ Add the following line in the **jsList** section:
 
 - **"src/GameAnalyticsJS_api.js"**
 
+<br>
 ####[JS_PROJECT_ROOT_FOLDER]frameworks/runtime-src/Classes
 Include the following header:
 
