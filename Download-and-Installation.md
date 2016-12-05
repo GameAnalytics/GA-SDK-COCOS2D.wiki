@@ -7,7 +7,7 @@ Unzip the downloaded .zip and place folders in your Cocos2D project as described
 C++
 ---
 
-Copy all the files inside the **cpp/Classes** folder and paste them here:
+Copy all the files/folders inside the **cpp/Classes** folder and paste them here:
 
 - **[CPP_PROJECT_ROOT_FOLDER]/Classes**
 
@@ -35,6 +35,28 @@ Copy the **libs** folder inside the **cpp/proj.win32** folder and paste it here:
 Copy the **libs** folder inside the **cpp/proj.win10** folder and paste it here:
 
 - **[CPP_PROJECT_ROOT_FOLDER]/proj.win10/[WIN10_PROJECT_NAME]**
+
+JS
+--- 
+
+Copy all the files/folders inside the **js/frameworks/runtime-src/Classes** folder and paste them here:
+
+- **[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/Classes**
+
+<br>
+Copy all the files inside the **js/frameworks/runtime-src/proj.ios_mac/ios** folder and paste them here:
+
+- **[JS_PROJECT_ROOT_FOLDER]/js/frameworks/runtime-srcproj.ios_mac/ios**
+
+<br>
+Copy all the files inside the **js/frameworks/runtime-src/proj.ios_mac/mac** folder and paste them here:
+
+- **[JS_PROJECT_ROOT_FOLDER]/js/frameworks/runtime-srcproj.ios_mac/mac**
+
+<br>
+Copy the **libs** folder inside the **js/frameworks/runtime-src/proj.win32** folder and paste it here:
+
+- **[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/proj.win32**
 
 <br><br>
 [**NEXT &nbsp;→**](Configure Android Studio)
