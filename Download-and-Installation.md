@@ -97,6 +97,9 @@ sc->addRegisterCallback(register_all_GameAnalyticsJS);
 Lua
 ---
 ###Copying files
+Copy all the files/folders inside the **Classes** folder and paste them here:
+
+- **[LUA_PROJECT_ROOT_FOLDER]/Classes**
 
 <br><br>
 [**NEXT &nbsp;→**](Configure Android Studio)
