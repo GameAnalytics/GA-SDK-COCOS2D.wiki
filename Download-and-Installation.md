@@ -4,6 +4,10 @@ To download the SDK use this link or use the **Download ZIP** button from the re
 
 Unzip the downloaded .zip and place folders in your Cocos2D project as described below.
 
+- [C++]()
+- [JS]()
+- [Lua]()
+
 C++
 ---
 ###Copying files
