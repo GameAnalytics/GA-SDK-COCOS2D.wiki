@@ -39,9 +39,19 @@ Copy the **libs** folder inside the **cpp/proj.win10** folder and paste it here:
 JS
 --- 
 
+Copy all the files inside the **js/src** folder and paste it here:
+
+- **[JS_PROJECT_ROOT_FOLDER]/src**
+
+<br>
 Copy all the files/folders inside the **js/frameworks/runtime-src/Classes** folder and paste them here:
 
 - **[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/Classes**
+
+<br>
+Copy the **gameanalytics** folder found inside the **js/frameworks/runtime-src/proj.android-studio/app/jni** and paste it here:
+
+- **[CPP_PROJECT_ROOT_FOLDER]/js/frameworks/runtime-src/proj.android-studio/app/jni** 
 
 <br>
 Copy all the files inside the **js/frameworks/runtime-src/proj.ios_mac/ios** folder and paste them here:
