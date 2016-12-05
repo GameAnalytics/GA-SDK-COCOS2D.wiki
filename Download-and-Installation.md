@@ -27,14 +27,14 @@ Copy all the files inside the **cpp/proj.ios_mac/mac** folder and paste them her
 - **[CPP_PROJECT_ROOT_FOLDER]/proj.ios_mac/mac**
 
 <br>
-Copy all the files inside the **cpp/proj.win32** folder and paste them here:
+Copy the **libs** folder inside the **cpp/proj.win32** folder and paste it here:
 
 - **[CPP_PROJECT_ROOT_FOLDER]/proj.win32**
 
 <br>
-Copy all the files inside the **cpp/proj.win10** folder and paste them here:
+Copy the **libs** folder inside the **cpp/proj.win10** folder and paste it here:
 
-- **[CPP_PROJECT_ROOT_FOLDER]/proj.win10**
+- **[CPP_PROJECT_ROOT_FOLDER]/proj.win10/[WIN10_PROJECT_NAME]**
 
 <br><br>
 [**NEXT &nbsp;→**](Configure Android Studio)
