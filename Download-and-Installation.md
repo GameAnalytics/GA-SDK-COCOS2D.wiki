@@ -44,7 +44,7 @@ Copy all the files inside the **js/src** folder and paste it here:
 - **[JS_PROJECT_ROOT_FOLDER]/src**
 
 <br>
-Edit **[JS_PROJECT_ROOT_FOLDER]/project.json** and the following line in the **jsList** section:
+Edit **[JS_PROJECT_ROOT_FOLDER]/project.json** and add the following line in the **jsList** section:
 
 - **"src/GameAnalyticsJS_api.js"**
 
