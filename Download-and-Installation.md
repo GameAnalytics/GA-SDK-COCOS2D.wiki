@@ -7,32 +7,32 @@ Unzip the downloaded .zip and place folders in your Cocos2D project as described
 C++
 ---
 ###Copying files
-Copy all the files/folders inside the **cpp/Classes** folder and paste them here:
+Copy all the files/folders inside the **Classes** folder and paste them here:
 
 - **[CPP_PROJECT_ROOT_FOLDER]/Classes**
 
 <br>
-Copy the **gameanalytics** folder found inside the **cpp/proj.android-studio/app/jni** and paste it here:
+Copy the **gameanalytics** folder found inside the **proj.android-studio/app/jni** and paste it here:
 
 - **[CPP_PROJECT_ROOT_FOLDER]/proj.android-studio/app/jni** 
 
 <br>
-Copy all the files inside the **cpp/proj.ios_mac/ios** folder and paste them here:
+Copy all the files inside the **proj.ios_mac/ios** folder and paste them here:
 
 - **[CPP_PROJECT_ROOT_FOLDER]/proj.ios_mac/ios**
 
 <br>
-Copy all the files inside the **cpp/proj.ios_mac/mac** folder and paste them here:
+Copy all the files inside the **proj.ios_mac/mac** folder and paste them here:
 
 - **[CPP_PROJECT_ROOT_FOLDER]/proj.ios_mac/mac**
 
 <br>
-Copy the **libs** folder inside the **cpp/proj.win32** folder and paste it here:
+Copy the **libs** folder inside the **proj.win32** folder and paste it here:
 
 - **[CPP_PROJECT_ROOT_FOLDER]/proj.win32**
 
 <br>
-Copy the **libs** folder inside the **cpp/proj.win10** folder and paste it here:
+Copy the **libs** folder inside the **proj.win10** folder and paste it here:
 
 - **[CPP_PROJECT_ROOT_FOLDER]/proj.win10/[WIN10_PROJECT_NAME]**
 
@@ -50,22 +50,22 @@ Copy all the files/folders inside the **js/frameworks/runtime-src/Classes** fold
 - **[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/Classes**
 
 <br>
-Copy the **gameanalytics** folder found inside the **js/frameworks/runtime-src/proj.android-studio/app/jni** and paste it here:
+Copy the **gameanalytics** folder found inside the **proj.android-studio/app/jni** and paste it here:
 
 - **[CPP_PROJECT_ROOT_FOLDER]/js/frameworks/runtime-src/proj.android-studio/app/jni** 
 
 <br>
-Copy all the files inside the **js/frameworks/runtime-src/proj.ios_mac/ios** folder and paste them here:
+Copy all the files inside the **proj.ios_mac/ios** folder and paste them here:
 
 - **[JS_PROJECT_ROOT_FOLDER]/js/frameworks/runtime-srcproj.ios_mac/ios**
 
 <br>
-Copy all the files inside the **js/frameworks/runtime-src/proj.ios_mac/mac** folder and paste them here:
+Copy all the files inside the **/proj.ios_mac/mac** folder and paste them here:
 
 - **[JS_PROJECT_ROOT_FOLDER]/js/frameworks/runtime-srcproj.ios_mac/mac**
 
 <br>
-Copy the **libs** folder inside the **js/frameworks/runtime-src/proj.win32** folder and paste it here:
+Copy the **libs** folder inside the **proj.win32** folder and paste it here:
 
 - **[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/proj.win32**
 
@@ -77,7 +77,7 @@ Add the following line in the **jsList** section:
 - "src/ga_enums.js"
 
 <br>
-####[JS_PROJECT_ROOT_FOLDER]frameworks/runtime-src/Classes
+####[JS_PROJECT_ROOT_FOLDER]frameworks/runtime-src/Classes/AppDelegate.cpp
 Include the following header:
 
 ``` c++
