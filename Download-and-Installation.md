@@ -73,6 +73,7 @@ Copy the **libs** folder inside the **proj.win32** folder and paste it here:
 
 - **[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/proj.win32**
 
+<br>
 ###Modifying files
 [JS_PROJECT_ROOT_FOLDER]/project.json
 
