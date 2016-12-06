@@ -75,7 +75,7 @@ Copy the **libs** folder inside the **proj.win32** folder and paste it here:
 
 <br>
 ###Modifying files
-[JS_PROJECT_ROOT_FOLDER]/project.json
+####[JS_PROJECT_ROOT_FOLDER]/project.json
 
 Add the following line in the **jsList** section:
 
