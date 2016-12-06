@@ -81,7 +81,7 @@ Add the following line in the **jsList** section:
 - "src/ga_enums.js"
 
 <br>
-####[JS_PROJECT_ROOT_FOLDER]frameworks/runtime-src/Classes/AppDelegate.cpp
+####[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/Classes/AppDelegate.cpp
 Include the following header:
 
 ``` c++
@@ -100,6 +100,20 @@ Lua
 Copy all the files/folders inside the **Classes** folder and paste them here:
 
 - **[LUA_PROJECT_ROOT_FOLDER]/Classes**
+
+###Modifying files
+####[LUA_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/Classes/AppDelegate.cpp
+Include the following header:
+
+``` c++
+#include "luabindings/GameAnalyticsLua.hpp"
+```
+
+Add the following line in the **applicationDidFinishLaunching()** method:
+
+``` c++
+register_all_GameAnalyticsLua(L);
+```
 
 <br><br>
 [**NEXT &nbsp;→**](Configure Android Studio)
