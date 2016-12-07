@@ -24,9 +24,10 @@ Read more about retrieving these needed fields at the Google documentation [here
 
 <br>
 Add a business event when an in-app purchase is completed (Google Play Store only supported at the moment).
-``` c++
-gameanalytics::cocos2d::GameAnalytics::addBusinessEvent("USD", 1000, "item", "id", "cart", "[receipt]", "[signature]");
-```
+
+- **C++**: `gameanalytics::cocos2d::GameAnalytics::addBusinessEvent("USD", 1000, "item", "id", "cart", "[receipt]", "[signature]");`
+- **JS**: `ga.GameAnalytics.addBusinessEvent("USD", 1000, "item", "id", "cart", "[receipt]", "[signature]");`
+- **Lua**: `ga.GameAnalytics:addBusinessEvent("USD", 1000, "item", "id", "cart", "[receipt]", "[signature]")`
 
 <br>
 
@@ -47,9 +48,10 @@ If the receipt/signature is **null** (or is an invalid receipt) then it will be 
 ##iOS
 ####Business event with receipt
 When an in-app purchase is completed call the following method.
-``` c++
- gameanalytics::cocos2d::GameAnalytics::addBusinessEvent("USD", 999, "Weapon", "SwordOfFire", "Menu", "[receipt]"];
-```
+
+- **C++**: `gameanalytics::cocos2d::GameAnalytics::addBusinessEvent("USD", 999, "Weapon", "SwordOfFire", "Menu", "[receipt]");`
+- **JS**: `ga.GameAnalytics.addBusinessEvent("USD", 999, "Weapon", "SwordOfFire", "Menu", "[receipt]");`
+- **Lua**: `ga.GameAnalytics:addBusinessEvent("USD", 999, "Weapon", "SwordOfFire", "Menu", "[receipt]")`
 
 <br>
 
@@ -72,9 +74,9 @@ Using an alternative method it is possible to let the SDK **retrieve the receipt
 > :warning:  
 > Using this method on **iOS6.x** devices will cause the business event to be ignored. When supporting iOS6 you should retrieve and specify receipt manually.
 
-``` c++
- gameanalytics::cocos2d::GameAnalytics::addBusinessEventAndAutoFetchReceipt("USD", 999, "Weapon", "SwordOfFire", "Menu");
-```  
+- **C++**: `gameanalytics::cocos2d::GameAnalytics::addBusinessEventAndAutoFetchReceipt("USD", 999, "Weapon", "SwordOfFire", "Menu");`
+- **JS**: `ga.GameAnalytics.addBusinessEventAndAutoFetchReceipt("USD", 999, "Weapon", "SwordOfFire", "Menu");`
+- **Lua**: `ga.GameAnalytics:addBusinessEventAndAutoFetchReceipt("USD", 999, "Weapon", "SwordOfFire", "Menu")` 
 
 <br>
 > :information_source:  
