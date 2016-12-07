@@ -81,7 +81,7 @@ ga.GameAnalytics.configureAvailableCustomDimensions03(["horde", "alliance"]);
 ```
 
 ####Lua
-``` javascript
+``` lua
 ga.GameAnalytics:configureAvailableResourceCurrencies({"gems", "gold"});
 ga.GameAnalytics:configureAvailableResourceItemTypes({"boost", "gold"});
 ga.GameAnalytics:configureAvailableCustomDimensions01({"ninja", "samurai"});
