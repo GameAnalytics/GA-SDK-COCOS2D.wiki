@@ -15,10 +15,19 @@ The **configuration** and **initialization** steps should be called inside the *
 <br>
 Once step 1 & 2 is done you can add events at different parts of the game code where some relevant action is happening.
 
-<br>
-Remember to import the GameAnalytics package whenever you need to call the SDK.
+###C++
+Remember to import the GameAnalytics header file whenever you need to call the SDK.
 ``` c++
 #include "GameAnalytics.h";
+```
+
+###JS
+Nothing you need to include whenever you need to call the SDK from JavaScript.
+
+###Lua
+Remember to add this line to the lua scripts whenever you need to call the SDK.
+``` lua
+require("ga_enums")
 ```
 
 <br><br>
