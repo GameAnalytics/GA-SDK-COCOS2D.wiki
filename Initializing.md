@@ -10,6 +10,7 @@ Call this method to initialize using the **game key** and **secret key** for you
 > Head over [here](http://go.gameanalytics.com/signup) and register your game at the GameAnalytics website!
 
 <br>
+###C++
 Below is a common example of the code placed in the **AppDelegate** class.
 
 ``` c++  
@@ -62,6 +63,54 @@ bool AppDelegate::applicationDidFinishLaunching() {
 
     return true;
 }
+```
+
+###JS
+Below is a common example of the code placed in **main.js**.
+
+``` javascript
+cc.game.onStart = function(){
+    // ... other code from your project ...
+
+    ga.GameAnalytics.setEnabledInfoLog(true);
+    ga.GameAnalytics.setEnabledVerboseLog(true);
+
+    ga.GameAnalytics.configureBuild("0.10");
+
+    ga.GameAnalytics.configureAvailableResourceCurrencies(["gems", "gold"]);
+    ga.GameAnalytics.configureAvailableResourceItemTypes(["boost", "gold"]);
+    ga.GameAnalytics.configureAvailableCustomDimensions01(["ninja", "samurai"]);
+    ga.GameAnalytics.configureAvailableCustomDimensions02(["whale", "dolphin"]);
+    ga.GameAnalytics.configureAvailableCustomDimensions03(["horde", "alliance"]);
+
+    ga.GameAnalytics.initialize([game key]", "[secret key]);
+};
+```
+
+###Lua
+Below is a common example of the code placed in **MyApp.lua**.
+
+``` lua
+require("ga_enums")
+
+local MyApp = class("MyApp", cc.load("mvc").AppBase)
+
+function MyApp:onCreate()
+    -- ... other code from your project ...
+
+    ga.GameAnalytics:setEnabledInfoLog(true)
+    ga.GameAnalytics:setEnabledVerboseLog(true)
+
+    ga.GameAnalytics:configureBuild("0.10")
+
+    ga.GameAnalytics:configureAvailableResourceCurrencies({"gems", "gold"})
+    ga.GameAnalytics:configureAvailableResourceItemTypes({"boost", "lives"})
+    ga.GameAnalytics:configureAvailableCustomDimensions01({"ninja", "samurai"})
+    ga.GameAnalytics:configureAvailableCustomDimensions02({"whale", "dolphin"})
+    ga.GameAnalytics:configureAvailableCustomDimensions03({"horde", "alliance"})
+
+    ga.GameAnalytics:initialize([game key]", "[secret key])
+end
 ```
 
 ###Specific for Windows and Mac builds
