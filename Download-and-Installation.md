@@ -56,17 +56,17 @@ Copy all the files/folders inside the **js/frameworks/runtime-src/Classes** fold
 <br>
 Copy the **gameanalytics** folder found inside the **proj.android-studio/app/jni** and paste it here:
 
-- **[CPP_PROJECT_ROOT_FOLDER]/js/frameworks/runtime-src/proj.android-studio/app/jni** 
+- **[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/proj.android-studio/app/jni** 
 
 <br>
 Copy all the files inside the **proj.ios_mac/ios** folder and paste them here:
 
-- **[JS_PROJECT_ROOT_FOLDER]/js/frameworks/runtime-srcproj.ios_mac/ios**
+- **[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-srcproj.ios_mac/ios**
 
 <br>
 Copy all the files inside the **/proj.ios_mac/mac** folder and paste them here:
 
-- **[JS_PROJECT_ROOT_FOLDER]/js/frameworks/runtime-srcproj.ios_mac/mac**
+- **[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-srcproj.ios_mac/mac**
 
 <br>
 Copy the **libs** folder inside the **proj.win32** folder and paste it here:
@@ -98,9 +98,34 @@ sc->addRegisterCallback(register_all_GameAnalyticsJS);
 Lua
 ---
 ###Copying files
-Copy all the files/folders inside the **Classes** folder and paste them here:
+Copy all the files inside the **lua/src** folder and paste it here:
 
-- **[LUA_PROJECT_ROOT_FOLDER]/Classes**
+- **[LUA_PROJECT_ROOT_FOLDER]/src**
+
+<br>
+Copy all the files/folders inside the **lua/frameworks/runtime-src/Classes** folder and paste them here:
+
+- **[LUA_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/Classes**
+
+<br>
+Copy the **gameanalytics** folder found inside the **proj.android-studio/app/jni** and paste it here:
+
+- **[LUA_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/proj.android-studio/app/jni** 
+
+<br>
+Copy all the files inside the **proj.ios_mac/ios** folder and paste them here:
+
+- **[LUA_PROJECT_ROOT_FOLDER]/frameworks/runtime-srcproj.ios_mac/ios**
+
+<br>
+Copy all the files inside the **/proj.ios_mac/mac** folder and paste them here:
+
+- **[LUA_PROJECT_ROOT_FOLDER]/frameworks/runtime-srcproj.ios_mac/mac**
+
+<br>
+Copy the **libs** folder inside the **proj.win32** folder and paste it here:
+
+- **[LUA_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/proj.win32**
 
 ###Modifying files
 ####[LUA_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/Classes/AppDelegate.cpp
