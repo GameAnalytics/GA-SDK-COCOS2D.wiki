@@ -5,8 +5,12 @@ Resource events are used to register the flow of your in-game economy (virtual c
 
 
 **source** (add) Gem currency from an in-app purchase.
+
+- **C++**: `gameanalytics::cocos2d::GameAnalytics::addResourceEvent(gameanalytics::cocos2d::EGAResourceFlowType::Source, "Gems", 400, "IAP", "Coins400");`
+- **JS**: `ga.GameAnalytics.addResourceEvent(ga.EGAResourceFlowType.Source, "Gems", 400, "IAP", "Coins400");`
+- **Lua**: `ga.GameAnalytics:addResourceEvent(ga.EGAResourceFlowType.Source, "Gems", 400, "IAP", "Coins400")`
 ``` c++
-gameanalytics::cocos2d::GameAnalytics::addResourceEvent(gameanalytics::cocos2d::EGAResourceFlowType::Source, "Gems", 400, "IAP", "Coins400");
+
 ````
 
 **sink** (subtract) Gem currency to buy an item.
