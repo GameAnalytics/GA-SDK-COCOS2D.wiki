@@ -1,9 +1,9 @@
 Call this method to initialize using the **game key** and **secret key** for your game. 
 
-``` c++
-// Initialize
-gameanalytics::cocos2d::GameAnalytics::initialize("[game key]", "[secret key]");
-``` 
+- **C++**: `gameanalytics::cocos2d::GameAnalytics::initialize("[game key]", "[secret key]");`
+- **JS**: `ga.GameAnalytics.initialize("[game key]", "[secret key]");`
+- **Lua**: `ga.GameAnalytics:initialize("[game key]", "[secret key]")`
+
 
 >:bulb:  
 > Don't have any keys yet?<br>
