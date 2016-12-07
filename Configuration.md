@@ -12,7 +12,7 @@ Build is used to specify the current version of your game. Specify it using a st
 
 - **C++**: `gameanalytics::cocos2d::GameAnalytics::configureBuild("android 1.0.0");`
 - **JS**: `ga.GameAnalytics.configureBuild("android 1.0.0");`
-- **Lua**: `ga.GameAnalytics:configureBuild("android 1.0.0");`
+- **Lua**: `ga.GameAnalytics:configureBuild("android 1.0.0")`
 
 <br>
 **Custom userId**
@@ -25,7 +25,7 @@ Note that if you introduce this into a game that is already deployed (using the 
 
 - **C++**: `gameanalytics::cocos2d::GameAnalytics::configureUserId("user1234567879");`
 - **JS**: `ga.GameAnalytics.configureUserId("user1234567879");`
-- **Lua**: `ga.configureUserId("user1234567879");`
+- **Lua**: `ga.configureUserId("user1234567879")`
 
 <br>
 **Specifying allowed values**
@@ -82,11 +82,11 @@ ga.GameAnalytics.configureAvailableCustomDimensions03(["horde", "alliance"]);
 
 ####Lua
 ``` lua
-ga.GameAnalytics:configureAvailableResourceCurrencies({"gems", "gold"});
-ga.GameAnalytics:configureAvailableResourceItemTypes({"boost", "gold"});
-ga.GameAnalytics:configureAvailableCustomDimensions01({"ninja", "samurai"});
-ga.GameAnalytics:configureAvailableCustomDimensions02({"whale", "dolphin"});
-ga.GameAnalytics:configureAvailableCustomDimensions03({"horde", "alliance"});
+ga.GameAnalytics:configureAvailableResourceCurrencies({"gems", "gold"})
+ga.GameAnalytics:configureAvailableResourceItemTypes({"boost", "gold"})
+ga.GameAnalytics:configureAvailableCustomDimensions01({"ninja", "samurai"})
+ga.GameAnalytics:configureAvailableCustomDimensions02({"whale", "dolphin"})
+ga.GameAnalytics:configureAvailableCustomDimensions03({"horde", "alliance"})
 ```
 
 <br>
