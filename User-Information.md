@@ -10,19 +10,22 @@ During the game it is possible to set information about your users that will the
 
 <br>
 Set gender.
-``` c++
-gameanalytics::cocos2d::GameAnalytics::setGender(gameanalytics::cocos2d::EGAGender::Female);
-```
+
+- **C++**: `gameanalytics::cocos2d::GameAnalytics::setGender(gameanalytics::cocos2d::EGAGender::Female);`
+- **JS**: `ga.GameAnalytics.setGender(ga.EGAGender.Female);`
+- **Lua**: `ga.GameAnalytics:setGender(ga.EGAGender.Female)`
 
 Set birthyear.
-``` c++
-gameanalytics::cocos2d::GameAnalytics::setBirthYear(1980);
-```
+
+- **C++**: `gameanalytics::cocos2d::GameAnalytics::setBirthYear(1980);`
+- **JS**: `ga.GameAnalytics.setBirthYear(1980);`
+- **Lua**: `ga.GameAnalytics:setBirthYear(1980)`
 
 Set Facebook ID.
-``` c++
-gameanalytics::cocos2d::GameAnalytics::setFacebookId("123456789012345");
-```
+
+- **C++**: `gameanalytics::cocos2d::GameAnalytics:setFacebookId("123456789012345");`
+- **JS**: `ga.GameAnalytics.setFacebookId("123456789012345");`
+- **Lua**: `ga.GameAnalytics:setFacebookId("123456789012345")`
 
 <br>
 
