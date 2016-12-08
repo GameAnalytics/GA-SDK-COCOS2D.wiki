@@ -10,10 +10,25 @@ During the game it is possible to set the **active** value for each custom dimen
 * Progression
 
 Setting each custom dimension.
+####C++
 ``` c++
 gameanalytics::cocos2d::GameAnalytics::setCustomDimension01("ninja");
 gameanalytics::cocos2d::GameAnalytics::setCustomDimension02("dolphin");
 gameanalytics::cocos2d::GameAnalytics::setCustomDimension03("horde");
+```
+
+####JS
+``` javscript
+ga.GameAnalytics.setCustomDimension01("ninja");
+ga.GameAnalytics.setCustomDimension02("dolphin");
+ga.GameAnalytics.setCustomDimension03("horde");
+```
+
+####Lua
+``` lua
+ga.GameAnalytics:setCustomDimension01("ninja")
+ga.GameAnalytics:setCustomDimension02("dolphin")
+ga.GameAnalytics:setCustomDimension03("horde")
 ```
 
 Field            | Type    | Description | Example
