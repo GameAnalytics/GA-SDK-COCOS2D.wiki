@@ -9,26 +9,38 @@ Resource events are used to register the flow of your in-game economy (virtual c
 - **C++**: `gameanalytics::cocos2d::GameAnalytics::addResourceEvent(gameanalytics::cocos2d::EGAResourceFlowType::Source, "Gems", 400, "IAP", "Coins400");`
 - **JS**: `ga.GameAnalytics.addResourceEvent(ga.EGAResourceFlowType.Source, "Gems", 400, "IAP", "Coins400");`
 - **Lua**: `ga.GameAnalytics:addResourceEvent(ga.EGAResourceFlowType.Source, "Gems", 400, "IAP", "Coins400")`
-``` c++
-
-````
 
 **sink** (subtract) Gem currency to buy an item.
-``` c++
-gameanalytics::cocos2d::GameAnalytics::addResourceEvent(gameanalytics::cocos2d::EGAResourceFlowType::Sink, "Gems", 400, "Weapons", "SwordOfFire");
-````
+- **C++**: `gameanalytics::cocos2d::GameAnalytics::addResourceEvent(gameanalytics::cocos2d::EGAResourceFlowType::Source, "Gems", 400, "IAP", "Coins400");`
+- **JS**: `ga.GameAnalytics.addResourceEvent(ga.EGAResourceFlowType.Source, "Gems", 400, "IAP", "Coins400");`
+- **Lua**: `ga.GameAnalytics:addResourceEvent(ga.EGAResourceFlowType.Source, "Gems", 400, "IAP", "Coins400")`
 
 **sink** (subtract) Gem currency to **source** (buy) some amount of another virtual currency (BeamBooster).
+####C++
 ``` c++
 gameanalytics::cocos2d::GameAnalytics::addResourceEvent(gameanalytics::cocos2d::EGAResourceFlowType::Sink, "Gems", 100, "Boosters", "BeamBooster5Pack");
 
 gameanalytics::cocos2d::GameAnalytics::addResourceEvent(gameanalytics::cocos2d::EGAResourceFlowType::Source, "BeamBooster", 5, "Gems", "BeamBooster5Pack");
 ````
 
+####JS
+``` javascript
+ga.GameAnalytics.addResourceEvent(ga.EGAResourceFlowType.Sink, "Gems", 100, "Boosters", "BeamBooster5Pack");
+
+ga.GameAnalytics.addResourceEvent(ga.EGAResourceFlowType.Source, "BeamBooster", 5, "Gems", "BeamBooster5Pack");
+````
+
+####Lua
+``` lua
+ga.GameAnalytics:addResourceEvent(ga.EGAResourceFlowType.Sink, "Gems", 100, "Boosters", "BeamBooster5Pack")
+
+ga.GameAnalytics:addResourceEvent(ga.EGAResourceFlowType.Source, "BeamBooster", 5, "Gems", "BeamBooster5Pack")
+````
+
 **sink** (subtract) 3 BeamBooster currency that were used during a level.
-``` c++
-gameanalytics::cocos2d::GameAnalytics::addResourceEvent(gameanalytics::cocos2d::EGAResourceFlowType::Sink, "BeamBooster", 3, "Gameplay", "BeamBooster5Pack");
-```
+- **C++**: `gameanalytics::cocos2d::GameAnalytics::addResourceEvent(gameanalytics::cocos2d::EGAResourceFlowType::Sink, "BeamBooster", 3, "Gameplay", "BeamBooster5Pack");`
+- **JS**: `ga.GameAnalytics.addResourceEvent(ga.EGAResourceFlowType.Sink, "BeamBooster", 3, "Gameplay", "BeamBooster5Pack");`
+- **Lua**: `ga.GameAnalytics:addResourceEvent(ga.EGAResourceFlowType.Sink, "BeamBooster", 3, "Gameplay", "BeamBooster5Pack")`
 
 <br>
 
