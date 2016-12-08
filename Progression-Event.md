@@ -4,9 +4,10 @@ When a player is starting a progression attempt a **start** event should be adde
 When the player then finishes the attempt a **fail** or **complete** event should be added along with a score if needed.
 
 Add a progression **start** event.
-``` c++
-gameanalytics::cocos2d::GameAnalytics::addProgressionEvent(gameanalytics::cocos2d::EGAProgressionStatus::Start, "world01", "stage01", "level01");
-```
+
+- **C++**: `gameanalytics::cocos2d::GameAnalytics::addProgressionEvent(gameanalytics::cocos2d::EGAProgressionStatus::Start, "world01", "stage01", "level01");`
+- **JS**: `ga.GameAnalytics.addProgressionEvent(ga.EGAProgressionStatus.Start, "world01", "stage01", "level01");`
+- **Lua**: `ga.GameAnalytics:addProgressionEvent(ga.EGAProgressionStatus.Start, "world01", "stage01", "level01")`
 
 It is not required to use all 3 if your game does not have them.<br>
 * progression01
