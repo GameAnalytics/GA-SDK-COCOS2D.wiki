@@ -5,9 +5,10 @@ Every game is special. Therefore some needed events might not be covered by our 
 
 <br>
 To add a design event call the following method.
-``` c++
-gameanalytics::cocos2d::GameAnalytics::addDesignEvent("Kill:Sword:Robot");
-```
+
+- **C++**: `gameanalytics::cocos2d::GameAnalytics::addDesignEvent("Kill:Sword:Robot");`
+- **JS**: `ga.GameAnalytics.addDesignEvent("Kill:Sword:Robot");`
+- **Lua**: `ga.GameAnalytics:addDesignEvent("Kill:Sword:Robot")`
 
 It is also possible to add a float value to the event.  
 This will (in addition to **count**) make the **mean** and **sum** aggregation available in the tool.
