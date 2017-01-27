@@ -5,6 +5,7 @@ SETUP
 - [Configure Android Studio](Configure Android Studio)
 - [Configure XCode](Configure XCode)
 - [Configure Visual Studio](Configure Visual Studio)
+- [Configure Tizen IDE](Configure Tizen IDE)
 
 INITIALIZE SDK
 ----------------------------------
