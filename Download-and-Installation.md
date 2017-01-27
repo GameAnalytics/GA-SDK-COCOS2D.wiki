@@ -40,6 +40,11 @@ Copy the **libs** folder inside the **proj.win10** folder and paste it here:
 
 - **[CPP_PROJECT_ROOT_FOLDER]/proj.win10/[WIN10_PROJECT_NAME]**
 
+<br>
+Copy the **libs** folder inside the **proj.tizen** folder and paste it here:
+
+- **[CPP_PROJECT_ROOT_FOLDER]/proj.tizen**
+
 JS
 --- 
 
