@@ -146,5 +146,22 @@ Add the following line in the **applicationDidFinishLaunching()** method:
 register_all_GameAnalyticsLua(L);
 ```
 
+Cocos Creator (HTML5)
+---
+
+If you use Cocos Creator to build to HTML5 you can use our JavaScript SDK and install it like this by running the following command from the project root folder:
+
+``` shell
+npm install gameanalytics
+```
+
+And use it like this:
+
+``` javascript
+var ga = require('gameanalytics');
+
+ga.GameAnalytics.setEnabledInfoLog(true);
+```
+
 <br><br>
 [**NEXT &nbsp;→**](Configure Android Studio)
