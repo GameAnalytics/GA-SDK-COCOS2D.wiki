@@ -7,6 +7,7 @@ Unzip the downloaded .zip and place folders in your Cocos2D project as described
 - [C++](#c)
 - [JS](#js)
 - [Lua](#lua)
+- [Cocos Creator (HTML5)](#lua)
 
 C++
 ---
