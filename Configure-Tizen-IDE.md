@@ -10,4 +10,4 @@ Add the following privileges to the manifest file:
 - Add all **.cpp** and **.h** files from **Classes** to the project
 
 <br><br>
-[**NEXT &nbsp;→**](Using the SDK)
+[**NEXT &nbsp;→**](Configure Linux)
