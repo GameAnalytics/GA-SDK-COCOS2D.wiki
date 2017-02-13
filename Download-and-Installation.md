@@ -46,6 +46,11 @@ Copy the **libs** folder inside the **proj.tizen** folder and paste it here:
 
 - **[CPP_PROJECT_ROOT_FOLDER]/proj.tizen**
 
+<br>
+Copy the **libs** folder inside the **proj.linux** folder and paste it here:
+
+- **[CPP_PROJECT_ROOT_FOLDER]/proj.linux**
+
 JS
 --- 
 
@@ -78,6 +83,11 @@ Copy all the files inside the **/proj.ios_mac/mac** folder and paste them here:
 Copy the **libs** folder inside the **proj.win32** folder and paste it here:
 
 - **[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/proj.win32**
+
+<br>
+Copy the **libs** folder inside the **proj.linuz** folder and paste it here:
+
+- **[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/proj.linux**
 
 <br>
 ###Modifying files
@@ -132,6 +142,11 @@ Copy all the files inside the **/proj.ios_mac/mac** folder and paste them here:
 Copy the **libs** folder inside the **proj.win32** folder and paste it here:
 
 - **[LUA_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/proj.win32**
+
+<br>
+Copy the **libs** folder inside the **proj.linux** folder and paste it here:
+
+- **[LUA_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/proj.linux**
 
 ###Modifying files
 ####[LUA_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/Classes/AppDelegate.cpp
