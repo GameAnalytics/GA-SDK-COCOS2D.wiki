@@ -6,6 +6,7 @@ SETUP
 - [Configure XCode](Configure XCode)
 - [Configure Visual Studio](Configure Visual Studio)
 - [Configure Tizen IDE](Configure Tizen IDE)
+- [Configure Linux](Configure Linux)
 
 INITIALIZE SDK
 ----------------------------------
