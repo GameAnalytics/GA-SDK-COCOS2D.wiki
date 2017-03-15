@@ -10,21 +10,22 @@ During the game it is possible to set the **active** value for each custom dimen
 * Progression
 
 Setting each custom dimension.
-####C++
+
+#### C++
 ``` c++
 gameanalytics::cocos2d::GameAnalytics::setCustomDimension01("ninja");
 gameanalytics::cocos2d::GameAnalytics::setCustomDimension02("dolphin");
 gameanalytics::cocos2d::GameAnalytics::setCustomDimension03("horde");
 ```
 
-####JS
+#### JS
 ``` javscript
 ga.GameAnalytics.setCustomDimension01("ninja");
 ga.GameAnalytics.setCustomDimension02("dolphin");
 ga.GameAnalytics.setCustomDimension03("horde");
 ```
 
-####Lua
+#### Lua
 ``` lua
 ga.GameAnalytics:setCustomDimension01("ninja")
 ga.GameAnalytics:setCustomDimension02("dolphin")
@@ -35,10 +36,11 @@ Field            | Type    | Description | Example
 :---------------- | :------- | :------------- | :-----------
 customDimension  | string  | One of the available dimension values set in the [configuration phase](Configuration). Will persist cross session. Set to nil to reset. | ninja
 
-<br>
-> :information_source: <br>
+&nbsp;
+
+> :information_source:   
 > Read more about custom dimensions [here](http://www.gameanalytics.com/docs/custom-dimensions).
 
+&nbsp;
 
-<br><br>
-[**NEXT &nbsp;→**](User Information)
+[**NEXT &nbsp;→**](User-Information)
