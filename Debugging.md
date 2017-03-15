@@ -33,7 +33,8 @@ Enable verbose log when troubleshooting events.
 This can result in a lot of text. When troubleshooting/debugging events it is therefore recommended to enable/disable when performing the action that need inspection.
 
 Troubleshooting example.
-####C++
+
+#### C++
 ``` c++
  // enable verbose log
  gameanalytics::cocos2d::GameAnalytics::setEnabledVerboseLog(true);
@@ -43,7 +44,7 @@ Troubleshooting example.
  gameanalytics::cocos2d::GameAnalytics::setEnabledVerboseLog(false);
 ```
 
-####JS
+#### JS
 ``` javascript
  // enable verbose log
  ga.GameAnalytics.setEnabledVerboseLog(true);
@@ -53,7 +54,7 @@ Troubleshooting example.
  ga.GameAnalytics.setEnabledVerboseLog(false);
 ```
 
-####Lua
+#### Lua
 ``` lua
  -- enable verbose log
  ga.GameAnalytics:setEnabledVerboseLog(true)
@@ -63,5 +64,6 @@ Troubleshooting example.
  ga.GameAnalytics:setEnabledVerboseLog(false)
 ```
 
-<br><br>
-[**NEXT &nbsp;→**](Verify Implementation)
+&nbsp;
+
+[**NEXT &nbsp;→**](Verify-Implementation)
