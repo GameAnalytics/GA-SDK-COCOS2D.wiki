@@ -11,42 +11,49 @@ Unzip the downloaded .zip and place folders in your Cocos2D project as described
 
 C++
 ---
-###Copying files
+### Copying files
 Copy all the files/folders inside the **Classes** folder and paste them here:
 
 - **[CPP_PROJECT_ROOT_FOLDER]/Classes**
 
-<br>
+&nbsp;
+
 Copy the **gameanalytics** folder found inside the **proj.android-studio/app/jni** and paste it here:
 
 - **[CPP_PROJECT_ROOT_FOLDER]/proj.android-studio/app/jni** 
 
-<br>
+&nbsp;
+
 Copy all the files inside the **proj.ios_mac/ios** folder and paste them here:
 
 - **[CPP_PROJECT_ROOT_FOLDER]/proj.ios_mac/ios**
 
-<br>
+&nbsp;
+
 Copy all the files inside the **proj.ios_mac/mac** folder and paste them here:
 
 - **[CPP_PROJECT_ROOT_FOLDER]/proj.ios_mac/mac**
 
-<br>
+&nbsp;
+
 Copy the **libs** folder inside the **proj.win32** folder and paste it here:
 
 - **[CPP_PROJECT_ROOT_FOLDER]/proj.win32**
 
-<br>
+&nbsp;
+
 Copy the **libs** folder inside the **proj.win10** folder and paste it here:
 
 - **[CPP_PROJECT_ROOT_FOLDER]/proj.win10/[WIN10_PROJECT_NAME]**
 
-<br>
+&nbsp;
+
 Copy the **libs** folder inside the **proj.tizen** folder and paste it here:
 
 - **[CPP_PROJECT_ROOT_FOLDER]/proj.tizen**
 
-<br>
+&nbsp;
+
 Copy the **libs** folder inside the **proj.linux** folder and paste it here:
 
 - **[CPP_PROJECT_ROOT_FOLDER]/proj.linux**
@@ -54,51 +61,59 @@ Copy the **libs** folder inside the **proj.linux** folder and paste it here:
 JS
 --- 
 
-###Copying files
+### Copying files
 Copy all the files inside the **js/src** folder and paste it here:
 
 - **[JS_PROJECT_ROOT_FOLDER]/src**
 
-<br>
+&nbsp;
+
 Copy all the files/folders inside the **js/frameworks/runtime-src/Classes** folder and paste them here:
 
 - **[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/Classes**
 
-<br>
+&nbsp;
+
 Copy the **gameanalytics** folder found inside the **proj.android-studio/app/jni** and paste it here:
 
 - **[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/proj.android-studio/app/jni** 
 
-<br>
+&nbsp;
+
 Copy all the files inside the **proj.ios_mac/ios** folder and paste them here:
 
 - **[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-srcproj.ios_mac/ios**
 
-<br>
+&nbsp;
+
 Copy all the files inside the **/proj.ios_mac/mac** folder and paste them here:
 
 - **[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-srcproj.ios_mac/mac**
 
-<br>
+&nbsp;
+
 Copy the **libs** folder inside the **proj.win32** folder and paste it here:
 
 - **[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/proj.win32**
 
-<br>
+&nbsp;
+
 Copy the **libs** folder inside the **proj.linuz** folder and paste it here:
 
 - **[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/proj.linux**
 
-<br>
-###Modifying files
-####[JS_PROJECT_ROOT_FOLDER]/project.json
+&nbsp;
+
+### Modifying files
+#### [JS_PROJECT_ROOT_FOLDER]/project.json
 
 Add the following line in the **jsList** section:
 
 - "src/ga_enums.js"
 
-<br>
-####[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/Classes/AppDelegate.cpp
+&nbsp;
+
+#### [JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/Classes/AppDelegate.cpp
 Include the following header:
 
 ``` c++
@@ -113,43 +128,49 @@ sc->addRegisterCallback(register_all_GameAnalyticsJS);
 
 Lua
 ---
-###Copying files
+### Copying files
 Copy all the files inside the **lua/src** folder and paste it here:
 
 - **[LUA_PROJECT_ROOT_FOLDER]/src**
 
-<br>
+&nbsp;
+
 Copy all the files/folders inside the **lua/frameworks/runtime-src/Classes** folder and paste them here:
 
 - **[LUA_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/Classes**
 
-<br>
+&nbsp;
+
 Copy the **gameanalytics** folder found inside the **proj.android-studio/app/jni** and paste it here:
 
 - **[LUA_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/proj.android-studio/app/jni** 
 
-<br>
+&nbsp;
+
 Copy all the files inside the **proj.ios_mac/ios** folder and paste them here:
 
 - **[LUA_PROJECT_ROOT_FOLDER]/frameworks/runtime-srcproj.ios_mac/ios**
 
-<br>
+&nbsp;
+
 Copy all the files inside the **/proj.ios_mac/mac** folder and paste them here:
 
 - **[LUA_PROJECT_ROOT_FOLDER]/frameworks/runtime-srcproj.ios_mac/mac**
 
-<br>
+&nbsp;
+
 Copy the **libs** folder inside the **proj.win32** folder and paste it here:
 
 - **[LUA_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/proj.win32**
 
-<br>
+&nbsp;
+
 Copy the **libs** folder inside the **proj.linux** folder and paste it here:
 
 - **[LUA_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/proj.linux**
 
-###Modifying files
-####[LUA_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/Classes/AppDelegate.cpp
+### Modifying files
+#### [LUA_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/Classes/AppDelegate.cpp
 Include the following header:
 
 ``` c++
@@ -179,5 +200,6 @@ var ga = require('gameanalytics');
 ga.GameAnalytics.setEnabledInfoLog(true);
 ```
 
-<br><br>
-[**NEXT &nbsp;→**](Configure Android Studio)
+&nbsp;
+
+[**NEXT &nbsp;→**](Configure-Android-Studio)
