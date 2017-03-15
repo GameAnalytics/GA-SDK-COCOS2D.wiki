@@ -9,8 +9,9 @@ Call this method to initialize using the **game key** and **secret key** for you
 > Don't have any keys yet?<br>
 > Head over [here](http://go.gameanalytics.com/signup) and register your game at the GameAnalytics website!
 
-<br>
-###C++
+&nbsp;
+
+### C++
 Below is a common example of the code placed in the **AppDelegate** class.
 
 ``` c++  
@@ -65,7 +66,7 @@ bool AppDelegate::applicationDidFinishLaunching() {
 }
 ```
 
-###JS
+### JS
 Below is a common example of the code placed in **main.js**.
 
 ``` javascript
@@ -87,7 +88,7 @@ cc.game.onStart = function(){
 };
 ```
 
-###Lua
+### Lua
 Below is a common example of the code placed in **MyApp.lua**.
 
 ``` lua
@@ -113,7 +114,7 @@ function MyApp:onCreate()
 end
 ```
 
-###Specific for Windows and Mac builds
+### Specific for Windows and Mac builds
 When running on Windows and Mac platforms Cocos2D has no way to catch when the application exits, so to trigger the end session event add the **AppDelegate.applicationDidEnterBackground()** to **main.cpp** like this:
 
 ```c++
@@ -145,5 +146,6 @@ void AppDelegate::applicationDidEnterBackground() {
 }
 ```
 
-<br><br>
-[**NEXT &nbsp;→**](About Events)
+&nbsp;
+
+[**NEXT &nbsp;→**](About-Events)
