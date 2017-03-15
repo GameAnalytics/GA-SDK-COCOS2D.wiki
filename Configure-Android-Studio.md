@@ -16,7 +16,8 @@ buildToolsVersion "24.0.2"
 targetSdkVersion 24
 ```
 
-<br>
+&nbsp;
+
 ### proj.android-studio/app/build.gradle
 In the **[PROJECT_ROOT_FOLDER]/proj.android-studio/app/build.gradle** file add the following to the dependencies section.
 
@@ -27,8 +28,8 @@ compile 'com.gameanalytics.sdk:gameanalytics-android:3.2.4'
 
 You can find the latest version of the Android library [here](https://github.com/GameAnalytics/GA-SDK-ANDROID).
 
-<br>
-<br>
+&nbsp;
+
 ### proj.android-studio/app/jni/Android.mk
 In the **[PROJECT_ROOT_FOLDER]/proj.android-studio/app/jni/Android.mk** add the following to **LOCAL_SRC_FILES** section.
 
@@ -43,7 +44,8 @@ Also add the following to the **LOCAL_C_INCLUDES** section.
 $(LOCAL_PATH)/gameanalytics
 ```
 
-<br>
+&nbsp;
+
 ## Orientation change configuration
 If your game can change orientation then each time this happens it will **cause the activity to destroy** and be recreated. This will **create a new session** in the SDK. To avoid this it is **very important** to add the following line along with your activity entry in the **AndroidManifest.xml** file
 
@@ -65,6 +67,6 @@ Here is an example of an activity entry inside the **AndroidManifest.xml**.
 </activity>
 ```
 
+&nbsp;
 
-<br><br>
-[**NEXT &nbsp;→**](Configure XCode)
+[**NEXT &nbsp;→**](Configure-XCode)
