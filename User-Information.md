@@ -8,7 +8,8 @@ During the game it is possible to set information about your users that will the
 > These user values will persist cross session/game-launch.<br>
 > Set them to nil to reset.
 
-<br>
+&nbsp;
+
 Set gender.
 
 - **C++**: `gameanalytics::cocos2d::GameAnalytics::setGender(gameanalytics::cocos2d::EGAGender::Female);`
@@ -27,7 +28,7 @@ Set Facebook ID.
 - **JS**: `ga.GameAnalytics.setFacebookId("123456789012345");`
 - **Lua**: `ga.GameAnalytics:setFacebookId("123456789012345")`
 
-<br>
+&nbsp;
 
 Field        | Type     | Description | Example 
 :------------| :------- | :------------- | :---------
@@ -35,10 +36,6 @@ gender       | string   | Gender of player. | gameanalytics::cocos2d::EGAGender:
 birthYear    | integer   | The year the player was born. | 1980
 facebookId   | string   | Facebook Id of the player. | 123456789012345
 
-<!--
-<br>
-> :information_source:  
-> Read more about user information [here](www.gameanalytics.com)
--->
-<br><br>
+&nbsp;
+
 [**NEXT &nbsp;→**](Debugging)
