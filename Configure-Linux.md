@@ -1,4 +1,4 @@
-###CMakeLists.txt
+### CMakeLists.txt
 
 Link to **dl** library (as well as the other dependencies for GameAnalytics as shown in the example) for Linux build: 
 
@@ -14,5 +14,6 @@ if(LINUX)
 endif(LINUX)
 ```
 
-<br><br>
-[**NEXT &nbsp;→**](Using the SDK)
+&nbsp;
+
+[**NEXT &nbsp;→**](Using-the-SDK)
