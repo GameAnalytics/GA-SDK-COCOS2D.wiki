@@ -118,6 +118,8 @@ void MyIAPListenerClass::onSuccess(sdkbox::Product const& p)
 }
 ```
 
+So on Android **receiptCipheredPayload** contains the signature needed for the business events and iOS **receiptCipheredPayload** is the receipt.
+
 &nbsp;
 
 > :information_source:  
