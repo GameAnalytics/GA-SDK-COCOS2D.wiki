@@ -99,7 +99,7 @@ Using an alternative method it is possible to let the SDK **retrieve the receipt
 - **JS**: `ga.GameAnalytics.addBusinessEventAndAutoFetchReceipt("USD", 999, "Weapon", "SwordOfFire", "Menu");`
 - **Lua**: `ga.GameAnalytics:addBusinessEventAndAutoFetchReceipt("USD", 999, "Weapon", "SwordOfFire", "Menu")` 
 
-## How to get receipts using SDKBOX IAP
+## How to get receipts using SDKBOX IAP (Android and iOS)
 Make sure you have called these methods before making In-App purchases (where **iapListener** implements `public sdkbox::IAPListener`):
 ``` c++
 sdkbox::IAP::enableUserSideVerification(true);
