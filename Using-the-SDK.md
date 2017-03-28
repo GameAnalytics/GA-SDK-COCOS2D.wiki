@@ -19,7 +19,7 @@ Once step 1 & 2 is done you can add events at different parts of the game code w
 ### C++
 Remember to import the GameAnalytics header file whenever you need to call the SDK.
 ``` c++
-#include "GameAnalytics.h";
+#include "GameAnalytics.h"
 ```
 
 ### JS
