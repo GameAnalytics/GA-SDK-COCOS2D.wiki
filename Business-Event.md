@@ -99,6 +99,25 @@ Using an alternative method it is possible to let the SDK **retrieve the receipt
 - **JS**: `ga.GameAnalytics.addBusinessEventAndAutoFetchReceipt("USD", 999, "Weapon", "SwordOfFire", "Menu");`
 - **Lua**: `ga.GameAnalytics:addBusinessEventAndAutoFetchReceipt("USD", 999, "Weapon", "SwordOfFire", "Menu")` 
 
+## How to get receipts using SDKBOX IAP
+Make sure you have called these methods before making In-App purchases (where **iapListener** implements `public sdkbox::IAPListener`):
+``` c++
+sdkbox::IAP::enableUserSideVerification(true);
+sdkbox::IAP::setListener(iapListener);
+```
+
+Here is how to get receipts and to use to send business events so they get marked as valid events:
+``` c++
+void MyIAPListenerClass::onSuccess(sdkbox::Product const& p)
+{
+#if CC_TARGET_PLATFORM == CC_PLATFORM_ANDROID
+    gameanalytics::cocos2d::GameAnalytics::addBusinessEvent("USD", 1000, "item", "id", "cart", p.receipt.c_str(), p.receiptCipheredPayload.c_str());
+#elif CC_TARGET_PLATFORM == CC_PLATFORM_IOS
+    gameanalytics::cocos2d::GameAnalytics::addBusinessEvent("USD", 1000, "item", "id", "cart",  p.receiptCipheredPayload.c_str());
+#endif
+}
+```
+
 &nbsp;
 
 > :information_source:  
